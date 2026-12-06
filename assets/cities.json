@@ -1,0 +1,1543 @@
+[
+ {
+  "id": "lahore",
+  "city": "Lahore",
+  "lat": 31.469312,
+  "lng": 74.449662,
+  "hq": true,
+  "x": 2.21704,
+  "y": 1.12159,
+  "e": 0.031,
+  "n": 13,
+  "addr": "Head office: Plaza 167, Sector C, DHA Phase 6",
+  "list": [
+   "Head Office DHA",
+   "Airport Road (Bhatta Chowk)",
+   "Shadbagh",
+   "Batapur",
+   "Shalimar Link Road 1",
+   "Shalimar Link Road 2 (Dawlance Center)",
+   "Shahdara 1",
+   "Shahdara 2",
+   "Abid Market",
+   "Lal Pul",
+   "Sanda Road",
+   "Chungi Amar Sidhu",
+   "Thokar Niaz Baig"
+  ],
+  "br": [
+   {
+    "id": "lhr-airport",
+    "name": "Airport Road (Bhatta Chowk)",
+    "lat": 31.48674,
+    "lng": 74.41103,
+    "x": 2.19688,
+    "y": 1.13204,
+    "e": 0.031,
+    "exact": false,
+    "note": "Bhatta Chowk (no Google listing of this branch found)",
+    "addr": "Near Bhatta chowk, Airport Road Lahore",
+    "code": "APB",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/APB-1.jpg",
+     "assets/branches/APB-2.jpg"
+    ],
+    "pa": [
+     1.287,
+     0.882
+    ]
+   },
+   {
+    "id": "lhr-shadbagh",
+    "name": "Shadbagh",
+    "lat": 31.5987435,
+    "lng": 74.3424087,
+    "x": 2.16108,
+    "y": 1.19925,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Tokkay Wala Chowk, Shadbagh Lahore",
+    "code": "MTC-L",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/MTC-L-1.jpg",
+     "assets/branches/MTC-L-2.jpg"
+    ],
+    "pa": [
+     1.071,
+     0.703
+    ]
+   },
+   {
+    "id": "lhr-batapur",
+    "name": "Batapur",
+    "lat": 31.5960625,
+    "lng": 74.4888125,
+    "x": 2.23746,
+    "y": 1.19764,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite Bata Factory, Near Doce Bakers, Batapur Lahore",
+    "code": "AMBATA",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMBATA-1.jpg"
+    ],
+    "pa": [
+     1.0
+    ]
+   },
+   {
+    "id": "lhr-shalimar-1",
+    "name": "Shalimar Link Road 1",
+    "lat": 31.5810065,
+    "lng": 74.3814609,
+    "x": 2.18146,
+    "y": 1.1886,
+    "e": 0.031,
+    "exact": false,
+    "note": "same spot as Shalimar Link Road 2 (one listing for both)",
+    "addr": "Opposite Angori Cinema, Shalimar Link Road, Lahore",
+    "code": "AMSLR",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMSLR-1.jpg",
+     "assets/branches/AMSLR-2.jpg"
+    ],
+    "pa": [
+     1.705,
+     0.929
+    ]
+   },
+   {
+    "id": "lhr-shalimar-2",
+    "name": "Shalimar Link Road 2 (Dawlance Center)",
+    "lat": 31.5810065,
+    "lng": 74.3814609,
+    "x": 2.18146,
+    "y": 1.1886,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite Angori Cinema, Shalimar Link Road, Lahore",
+    "code": "AMSLR2",
+    "brand": "Saim Electronics",
+    "pics": [
+     "assets/branches/AMSLR2-1.jpg"
+    ],
+    "pa": [
+     0.839
+    ]
+   },
+   {
+    "id": "lhr-shahdara-1",
+    "name": "Shahdara 1",
+    "lat": 31.6179414,
+    "lng": 74.2888239,
+    "x": 2.13313,
+    "y": 1.21076,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite Wapda Office, Jiya Moosa Road, Shahdhra",
+    "code": "AMESCB-B1",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMESCB-B1-1.jpg",
+     "assets/branches/AMESCB-B1-2.jpg"
+    ],
+    "pa": [
+     1.354,
+     0.706
+    ],
+    "pq": true
+   },
+   {
+    "id": "lhr-shahdara-2",
+    "name": "Shahdara 2",
+    "lat": 31.6156736,
+    "lng": 74.2717047,
+    "x": 2.1242,
+    "y": 1.2094,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite Grand Palace Cinema, Sheikhpura Road, Shahdhra",
+    "code": "AMESHD2",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMESHD2-1.jpg"
+    ],
+    "pa": [
+     1.793
+    ],
+    "pq": true
+   },
+   {
+    "id": "lhr-abid",
+    "name": "Abid Market",
+    "lat": 31.552283,
+    "lng": 74.315204,
+    "x": 2.14689,
+    "y": 1.17137,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "120-Temple Road, Abid Market Lahore",
+    "code": "AMAM",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMAM-1.jpg",
+     "assets/branches/AMAM-2.jpg"
+    ],
+    "pa": [
+     1.393,
+     0.682
+    ]
+   },
+   {
+    "id": "lhr-lalpul",
+    "name": "Lal Pul",
+    "lat": 31.566094,
+    "lng": 74.399206,
+    "x": 2.19071,
+    "y": 1.17966,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Near Shall Petrol Pump, Lalpul Lahore",
+    "code": "AMLP",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMLP-1.jpg"
+    ],
+    "pa": [
+     1.135
+    ]
+   },
+   {
+    "id": "lhr-sanda",
+    "name": "Sanda Road",
+    "lat": 31.56178,
+    "lng": 74.29976,
+    "x": 2.13883,
+    "y": 1.17707,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opp National Eye Center Near NADRA Office Sanda Road Lahore",
+    "code": "AMSND",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMSND-1.jpg"
+    ],
+    "pa": [
+     1.036
+    ]
+   },
+   {
+    "id": "lhr-chungi",
+    "name": "Chungi Amar Sidhu",
+    "lat": 31.452859,
+    "lng": 74.353098,
+    "x": 2.16666,
+    "y": 1.11172,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite General Hospital, Near Yasir Broast, Chungi Amarsidhu, Lahore",
+    "code": "AMCAS",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMCAS-1.jpg",
+     "assets/branches/AMCAS-2.jpg"
+    ],
+    "pa": [
+     1.347,
+     0.891
+    ]
+   },
+   {
+    "id": "lhr-thokar",
+    "name": "Thokar Niaz Baig",
+    "lat": 31.467181,
+    "lng": 74.242754,
+    "x": 2.10909,
+    "y": 1.12031,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Ali town station near pizza online, Thokar Niaz Baig",
+    "code": "AMRRT",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMRRT-1.jpg",
+     "assets/branches/AMRRT-2.jpg"
+    ],
+    "pa": [
+     1.475,
+     1.057
+    ]
+   }
+  ],
+  "hqPage": {
+   "id": "hq",
+   "name": "Head Office DHA",
+   "lat": 31.4693124,
+   "lng": 74.4496622,
+   "exact": true,
+   "note": "",
+   "addr": "Plaza # 167, Sector C (CC1), DHA Phase 6, Lahore"
+  }
+ },
+ {
+  "id": "raiwind",
+  "city": "Raiwind",
+  "lat": 31.24944,
+  "lng": 74.21927,
+  "hq": false,
+  "x": 2.09684,
+  "y": 0.98966,
+  "e": 0.031,
+  "n": 1,
+  "addr": "Railway road near Jawa Jump, Raiwind Lahore",
+  "list": [
+   "Raiwind"
+  ],
+  "br": [
+   {
+    "id": "raiwind",
+    "name": "Raiwind",
+    "lat": 31.24944,
+    "lng": 74.21927,
+    "x": 2.09684,
+    "y": 0.98966,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Railway road near Jawa Jump, Raiwind Lahore",
+    "code": "AMRWD",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMRWD-1.jpg",
+     "assets/branches/AMRWD-2.jpg"
+    ],
+    "pa": [
+     1.342,
+     0.743
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sharaqpur",
+  "city": "Sharaqpur",
+  "lat": 31.465072,
+  "lng": 74.102955,
+  "hq": false,
+  "x": 2.03616,
+  "y": 1.11904,
+  "e": 0.027,
+  "n": 1,
+  "addr": "Circular Road, Opposite Girls College Sharqpur Sharif",
+  "list": [
+   "Sharaqpur"
+  ],
+  "br": [
+   {
+    "id": "sharaqpur",
+    "name": "Sharaqpur",
+    "lat": 31.465072,
+    "lng": 74.102955,
+    "x": 2.03616,
+    "y": 1.11904,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Circular Road, Opposite Girls College Sharqpur Sharif",
+    "code": "AMSQP",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMSQP-1.jpg"
+    ],
+    "pa": [
+     1.066
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sheikhupura",
+  "city": "Sheikhupura",
+  "lat": 31.713363,
+  "lng": 73.996043,
+  "hq": false,
+  "x": 1.98038,
+  "y": 1.26802,
+  "e": 0.031,
+  "n": 1,
+  "addr": "Gujranwala Road 32 chowk Opposite Tariq Hospital Seikhupura",
+  "list": [
+   "Sheikhupura"
+  ],
+  "br": [
+   {
+    "id": "sheikhupura",
+    "name": "Sheikhupura",
+    "lat": 31.713363,
+    "lng": 73.996043,
+    "x": 1.98038,
+    "y": 1.26802,
+    "e": 0.031,
+    "exact": false,
+    "note": "Tariq Hospital, Gujranwala Road (the branch is opposite it)",
+    "addr": "Gujranwala Road 32 chowk Opposite Tariq Hospital Seikhupura",
+    "code": "AMSKP",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMSKP-1.jpg",
+     "assets/branches/AMSKP-2.jpg"
+    ],
+    "pa": [
+     1.443,
+     0.726
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kasur",
+  "city": "Kasur",
+  "lat": 31.113407,
+  "lng": 74.457064,
+  "hq": false,
+  "x": 2.2209,
+  "y": 0.90804,
+  "e": 0.031,
+  "n": 1,
+  "addr": "Kacheri Road near Masjid Hussani Kot Ghulam Muhammad Kasur",
+  "list": [
+   "Kasur"
+  ],
+  "br": [
+   {
+    "id": "kasur",
+    "name": "Kasur",
+    "lat": 31.113407,
+    "lng": 74.457064,
+    "x": 2.2209,
+    "y": 0.90804,
+    "e": 0.031,
+    "exact": true,
+    "note": "",
+    "addr": "Kacheri Road near Masjid Hussani Kot Ghulam Muhammad Kasur",
+    "code": "AMQSR",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMQSR-1.jpg",
+     "assets/branches/AMQSR-2.jpg"
+    ],
+    "pa": [
+     1.207,
+     0.901
+    ]
+   }
+  ]
+ },
+ {
+  "id": "khudian",
+  "city": "Khudian",
+  "lat": 30.98201,
+  "lng": 74.273191,
+  "hq": false,
+  "x": 2.12497,
+  "y": 0.82921,
+  "e": 0.027,
+  "n": 1,
+  "addr": "New Lari Adda Khudian Khass, Main Depalpur Road, Kasoor",
+  "list": [
+   "Khudian"
+  ],
+  "br": [
+   {
+    "id": "khudian",
+    "name": "Khudian",
+    "lat": 30.98201,
+    "lng": 74.273191,
+    "x": 2.12497,
+    "y": 0.82921,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "New Lari Adda Khudian Khass, Main Depalpur Road, Kasoor",
+    "code": "AMEKKK",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMEKKK-1.jpg"
+    ],
+    "pa": [
+     1.102
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ellahabad",
+  "city": "Ellahabad",
+  "lat": 30.87495,
+  "lng": 74.05291,
+  "hq": false,
+  "x": 2.01005,
+  "y": 0.76497,
+  "e": 0.027,
+  "n": 1,
+  "addr": "Depalpur Road, Opposite Meezan Bank, Allabad",
+  "list": [
+   "Ellahabad"
+  ],
+  "br": [
+   {
+    "id": "ellahabad",
+    "name": "Ellahabad",
+    "lat": 30.87495,
+    "lng": 74.05291,
+    "x": 2.01005,
+    "y": 0.76497,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Depalpur Road, Opposite Meezan Bank, Allabad",
+    "code": "AMDPRAA",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMDPRAA-1.jpg"
+    ],
+    "pa": [
+     0.954
+    ]
+   }
+  ]
+ },
+ {
+  "id": "renala",
+  "city": "Renala Khurd",
+  "lat": 30.88356,
+  "lng": 73.58419,
+  "hq": false,
+  "x": 1.76552,
+  "y": 0.77014,
+  "e": 0.027,
+  "n": 1,
+  "addr": "Galla Mandi Renala Khurd, Near HBL Bank Renala Khurd",
+  "list": [
+   "Renala Khurd"
+  ],
+  "br": [
+   {
+    "id": "renala",
+    "name": "Renala Khurd",
+    "lat": 30.88356,
+    "lng": 73.58419,
+    "x": 1.76552,
+    "y": 0.77014,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Galla Mandi Renala Khurd, Near HBL Bank Renala Khurd",
+    "code": "AMERK",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMERK-1.jpg",
+     "assets/branches/AMERK-2.jpg"
+    ],
+    "pa": [
+     1.317,
+     0.814
+    ]
+   }
+  ]
+ },
+ {
+  "id": "okara",
+  "city": "Okara",
+  "lat": 30.809895,
+  "lng": 73.45261,
+  "hq": false,
+  "x": 1.69688,
+  "y": 0.72594,
+  "e": 0.027,
+  "n": 2,
+  "addr": "Benazir Road",
+  "list": [
+   "Okara",
+   "Okara 2 (Saim)"
+  ],
+  "br": [
+   {
+    "id": "okara-1",
+    "name": "Okara",
+    "lat": 30.80999,
+    "lng": 73.45277,
+    "x": 1.69696,
+    "y": 0.72599,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Benzir Road Near Railway Phatak, Okara",
+    "code": "AMEBNRO",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMEBNRO-1.jpg"
+    ],
+    "pa": [
+     1.328
+    ]
+   },
+   {
+    "id": "okara-2",
+    "name": "Okara 2 (Saim)",
+    "lat": 30.8098,
+    "lng": 73.45245,
+    "x": 1.69679,
+    "y": 0.72588,
+    "e": 0.027,
+    "exact": false,
+    "note": "Hassan Rasheed Hospital, Benazir Road (the branch is near it)",
+    "addr": "Benazir Road, Near Doctor Hassan Rasheed Clinic Opp Shingai Underpass Okara",
+    "code": "SAIM4",
+    "brand": "Saim Electronics",
+    "pics": [
+     "assets/branches/SAIM4-1.jpg"
+    ],
+    "pa": [
+     1.197
+    ]
+   }
+  ]
+ },
+ {
+  "id": "depalpur",
+  "city": "Depalpur",
+  "lat": 30.672569,
+  "lng": 73.659133,
+  "hq": false,
+  "x": 1.80462,
+  "y": 0.64354,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Near General buss stand opposite Gilani CNG & Admore petrol pump, Kasur Road, Depalpur",
+  "list": [
+   "Depalpur"
+  ],
+  "br": [
+   {
+    "id": "depalpur",
+    "name": "Depalpur",
+    "lat": 30.672569,
+    "lng": 73.659133,
+    "x": 1.80462,
+    "y": 0.64354,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Near General buss stand opposite Gilani CNG & Admore petrol pump, Kasur Road, Depalpur",
+    "code": "AMDLP",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMDLP-1.jpg",
+     "assets/branches/AMDLP-2.jpg"
+    ],
+    "pa": [
+     1.369,
+     0.919
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sahiwal",
+  "city": "Sahiwal",
+  "lat": 30.661845,
+  "lng": 73.10182,
+  "hq": false,
+  "x": 1.51387,
+  "y": 0.63711,
+  "e": 0.024,
+  "n": 2,
+  "addr": "Church Road and High Street",
+  "list": [
+   "Sahiwal",
+   "Sahiwal 2 (High Street)"
+  ],
+  "br": [
+   {
+    "id": "sahiwal",
+    "name": "Sahiwal",
+    "lat": 30.661845,
+    "lng": 73.10182,
+    "x": 1.51387,
+    "y": 0.63711,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Church Road, Sahiwal",
+    "code": "AMCRS",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMCRS-1.jpg"
+    ],
+    "pa": [
+     0.839
+    ]
+   },
+   {
+    "id": "sahiwal-2",
+    "name": "Sahiwal 2 (High Street)",
+    "lat": 30.665,
+    "lng": 73.106,
+    "x": 1.51605,
+    "y": 0.639,
+    "e": 0.024,
+    "exact": false,
+    "note": "High Street (approximate)",
+    "addr": "High Street Sahiwal",
+    "code": "AMHSS",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMHSS-1.jpg",
+     "assets/branches/AMHSS-2.jpg"
+    ],
+    "pa": [
+     1.401,
+     0.591
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chichawatni",
+  "city": "Chichawatni",
+  "lat": 30.529533,
+  "lng": 72.701842,
+  "hq": false,
+  "x": 1.3052,
+  "y": 0.55772,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Collage road chichawatni. near unique collage, Chichawatni",
+  "list": [
+   "Chichawatni"
+  ],
+  "br": [
+   {
+    "id": "chichawatni",
+    "name": "Chichawatni",
+    "lat": 30.529533,
+    "lng": 72.701842,
+    "x": 1.3052,
+    "y": 0.55772,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Collage road chichawatni. near unique collage, Chichawatni",
+    "code": "AMCHW",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMCHW-1.jpg",
+     "assets/branches/AMCHW-2.jpg"
+    ],
+    "pa": [
+     1.081,
+     0.716
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arifwala",
+  "city": "Arifwala",
+  "lat": 30.291721,
+  "lng": 73.071638,
+  "hq": false,
+  "x": 1.49812,
+  "y": 0.41503,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Thana Bazar Arifwala",
+  "list": [
+   "Arifwala"
+  ],
+  "br": [
+   {
+    "id": "arifwala",
+    "name": "Arifwala",
+    "lat": 30.291721,
+    "lng": 73.071638,
+    "x": 1.49812,
+    "y": 0.41503,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Thana Bazar Arifwala",
+    "code": "AMARW",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMARW-1.jpg"
+    ],
+    "pa": [
+     1.928
+    ]
+   }
+  ]
+ },
+ {
+  "id": "burewala",
+  "city": "Burewala",
+  "lat": 30.158748,
+  "lng": 72.68054,
+  "hq": false,
+  "x": 1.29409,
+  "y": 0.33525,
+  "e": 0.02,
+  "n": 5,
+  "addr": "Vehari Bazar and Shahbaz Chowk",
+  "list": [
+   "Burewala 1 (Orient Centre)",
+   "Burewala 2 (Chiq Centre)",
+   "Burewala 3",
+   "Burewala 4",
+   "Burewala 5 (Saim)"
+  ],
+  "br": [
+   {
+    "id": "burewala-1",
+    "name": "Burewala 1 (Orient Centre)",
+    "lat": 30.160013,
+    "lng": 72.674734,
+    "x": 1.29106,
+    "y": 0.33601,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Vehari Bazar Burewala",
+    "code": "AMOVBB",
+    "brand": "Orient Centre",
+    "pics": [
+     "assets/branches/AMOVBB-1.jpg"
+    ],
+    "pa": [
+     1.052
+    ]
+   },
+   {
+    "id": "burewala-2",
+    "name": "Burewala 2 (Chiq Centre)",
+    "lat": 30.158004,
+    "lng": 72.684723,
+    "x": 1.29627,
+    "y": 0.3348,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Link Joiyia Road, Shehbaz Chowk, Burewala",
+    "code": "AMCRV",
+    "brand": "Chiq Centre"
+   },
+   {
+    "id": "burewala-3",
+    "name": "Burewala 3",
+    "lat": 30.158004,
+    "lng": 72.684723,
+    "x": 1.29627,
+    "y": 0.3348,
+    "e": 0.02,
+    "exact": false,
+    "note": "same address as Burewala 2 (Shahbaz Chowk, Joia Road)",
+    "addr": "Link Joiyia Road, Shehbaz Chowk, Burewala",
+    "code": "AMHSCB",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMHSCB-1.jpg"
+    ],
+    "pa": [
+     1.336
+    ],
+    "pq": true
+   },
+   {
+    "id": "burewala-4",
+    "name": "Burewala 4",
+    "lat": 30.159101,
+    "lng": 72.680391,
+    "x": 1.29401,
+    "y": 0.33546,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Vehari Bazar, Near Machli Bazar, Burewala",
+    "code": "AMEVBB",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMEVBB-1.jpg"
+    ],
+    "pa": [
+     1.14
+    ],
+    "pq": true
+   },
+   {
+    "id": "burewala-5",
+    "name": "Burewala 5 (Saim)",
+    "lat": 30.15862,
+    "lng": 72.67813,
+    "x": 1.29283,
+    "y": 0.33517,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Vehari Bazar Burewala Near Wapda Office",
+    "code": "AMSAIM",
+    "brand": "Saim Electronics",
+    "pics": [
+     "assets/branches/AMSAIM-1.jpg"
+    ],
+    "pa": [
+     1.363
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vehari",
+  "city": "Vehari",
+  "lat": 30.047166,
+  "lng": 72.348116,
+  "hq": false,
+  "x": 1.12067,
+  "y": 0.2683,
+  "e": 0.02,
+  "n": 4,
+  "addr": "Club Road and Shaheen Market",
+  "list": [
+   "Vehari 1",
+   "Vehari 2",
+   "Honda Vehari",
+   "Saim 2 Vehari"
+  ],
+  "br": [
+   {
+    "id": "vehari-1",
+    "name": "Vehari 1",
+    "lat": 30.044332,
+    "lng": 72.352593,
+    "x": 1.123,
+    "y": 0.2666,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Club Road Vehari",
+    "code": "AMECRV-1",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMECRV-1-1.jpg"
+    ],
+    "pa": [
+     1.947
+    ],
+    "pq": true
+   },
+   {
+    "id": "vehari-2",
+    "name": "Vehari 2",
+    "lat": 30.054361,
+    "lng": 72.338228,
+    "x": 1.11551,
+    "y": 0.27262,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Club Road, near Bagh Wali Masjid, Vehari",
+    "code": "AMECRV-2",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMECRV-2-1.jpg"
+    ],
+    "pa": [
+     1.389
+    ],
+    "pq": true
+   },
+   {
+    "id": "vehari-honda",
+    "name": "Honda Vehari",
+    "lat": 30.04422,
+    "lng": 72.344605,
+    "x": 1.11883,
+    "y": 0.26653,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Club Road, Vehari",
+    "code": "AMHCRV",
+    "brand": "Chiq Centre",
+    "pics": [
+     "assets/branches/AMHCRV-1.jpg"
+    ],
+    "pa": [
+     1.552
+    ],
+    "pq": true
+   },
+   {
+    "id": "vehari-saim",
+    "name": "Saim 2 Vehari",
+    "lat": 30.045752,
+    "lng": 72.357037,
+    "x": 1.12532,
+    "y": 0.26745,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Club Road Vehari",
+    "code": "SAIM2",
+    "brand": "Saim Electronics",
+    "pics": [
+     "assets/branches/SAIM2-1.jpg",
+     "assets/branches/SAIM2-2.jpg"
+    ],
+    "pa": [
+     1.08,
+     0.604
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mianchannu",
+  "city": "Mian Channu",
+  "lat": 30.438986,
+  "lng": 72.352998,
+  "hq": false,
+  "x": 1.12321,
+  "y": 0.50339,
+  "e": 0.02,
+  "n": 1,
+  "addr": "Opposite Jazz Franchise Molvi Hadayat Ullah road, Mian Channu",
+  "list": [
+   "Mian Channu"
+  ],
+  "br": [
+   {
+    "id": "mianchannu",
+    "name": "Mian Channu",
+    "lat": 30.438986,
+    "lng": 72.352998,
+    "x": 1.12321,
+    "y": 0.50339,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Opposite Jazz Franchise Molvi Hadayat Ullah road, Mian Channu",
+    "code": "AMMC",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMMC-1.jpg",
+     "assets/branches/AMMC-2.jpg"
+    ],
+    "pa": [
+     1.407,
+     0.617
+    ]
+   }
+  ]
+ },
+ {
+  "id": "khanewal",
+  "city": "Khanewal",
+  "lat": 30.296445,
+  "lng": 71.917265,
+  "hq": false,
+  "x": 0.89589,
+  "y": 0.41787,
+  "e": 0.02,
+  "n": 1,
+  "addr": "Chowk Middu wala, block no 9, Khanewal",
+  "list": [
+   "Khanewal"
+  ],
+  "br": [
+   {
+    "id": "khanewal",
+    "name": "Khanewal",
+    "lat": 30.296445,
+    "lng": 71.917265,
+    "x": 0.89589,
+    "y": 0.41787,
+    "e": 0.02,
+    "exact": true,
+    "note": "",
+    "addr": "Chowk Middu wala, block no 9, Khanewal",
+    "code": "AMKHW",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMKHW-1.jpg"
+    ],
+    "pa": [
+     1.276
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pirmahal",
+  "city": "Pir Mahal",
+  "lat": 30.775029,
+  "lng": 72.435483,
+  "hq": false,
+  "x": 1.16624,
+  "y": 0.70502,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Ghosia Chowk, Pir Mahal",
+  "list": [
+   "Pir Mahal"
+  ],
+  "br": [
+   {
+    "id": "pirmahal",
+    "name": "Pir Mahal",
+    "lat": 30.775029,
+    "lng": 72.435483,
+    "x": 1.16624,
+    "y": 0.70502,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Ghosia Chowk, Pir Mahal",
+    "code": "AMEPMTTS",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMEPMTTS-1.jpg"
+    ],
+    "pa": [
+     1.254
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kamalia",
+  "city": "Kamalia",
+  "lat": 30.730808,
+  "lng": 72.649033,
+  "hq": false,
+  "x": 1.27765,
+  "y": 0.67848,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Main chichawatni road near new palace cinema Kamalia",
+  "list": [
+   "Kamalia"
+  ],
+  "br": [
+   {
+    "id": "kamalia",
+    "name": "Kamalia",
+    "lat": 30.730808,
+    "lng": 72.649033,
+    "x": 1.27765,
+    "y": 0.67848,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Main chichawatni road near new palace cinema Kamalia",
+    "code": "AMECWRK",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMECWRK-1.jpg"
+    ],
+    "pa": [
+     1.074
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tobateksingh",
+  "city": "Toba Tek Singh",
+  "lat": 30.971509,
+  "lng": 72.479097,
+  "hq": false,
+  "x": 1.189,
+  "y": 0.82291,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Irshad Plaza, Patwar khany wali gali, Toba Tek Singh",
+  "list": [
+   "Toba Tek Singh"
+  ],
+  "br": [
+   {
+    "id": "tobateksingh",
+    "name": "Toba Tek Singh",
+    "lat": 30.971509,
+    "lng": 72.479097,
+    "x": 1.189,
+    "y": 0.82291,
+    "e": 0.024,
+    "exact": true,
+    "note": "",
+    "addr": "Irshad Plaza, Patwar khany wali gali, Toba Tek Singh",
+    "code": "AMTOBA",
+    "brand": "Orient Centre",
+    "pics": [
+     "assets/branches/AMTOBA-1.jpg"
+    ],
+    "pa": [
+     1.431
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faisalabad",
+  "city": "Faisalabad",
+  "lat": 31.42676,
+  "lng": 73.10541,
+  "hq": false,
+  "x": 1.51574,
+  "y": 1.09606,
+  "e": 0.027,
+  "n": 4,
+  "addr": "Samanabad, Canal Road, Sheikhupura Road and Jhang Road",
+  "list": [
+   "Faisalabad 1 (Samanabad)",
+   "Faisalabad 2 (Canal Road)",
+   "Faisalabad 3 (Sheikhupura Road)",
+   "Faisalabad 4 (Jhang Road)"
+  ],
+  "br": [
+   {
+    "id": "fsd-1",
+    "name": "Faisalabad 1 (Samanabad)",
+    "lat": 31.394704,
+    "lng": 73.075405,
+    "x": 1.50009,
+    "y": 1.07682,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Samanabad Road, Faislabad",
+    "code": "AMSRF",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMSRF-1.jpg",
+     "assets/branches/AMSRF-2.jpg"
+    ],
+    "pa": [
+     1.556,
+     1.03
+    ]
+   },
+   {
+    "id": "fsd-3",
+    "name": "Faisalabad 2 (Canal Road)",
+    "lat": 31.432946,
+    "lng": 73.125864,
+    "x": 1.52641,
+    "y": 1.09977,
+    "e": 0.027,
+    "exact": true,
+    "note": "",
+    "addr": "Jhal Chowk, Faisalabad-2",
+    "code": "AMCRF",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMCRF-1.jpg",
+     "assets/branches/AMCRF-2.jpg"
+    ],
+    "pa": [
+     1.811,
+     0.924
+    ]
+   },
+   {
+    "id": "fsd-2",
+    "name": "Faisalabad 3 (Sheikhupura Road)",
+    "lat": 31.45263,
+    "lng": 73.11496,
+    "x": 1.52073,
+    "y": 1.11158,
+    "e": 0.027,
+    "exact": false,
+    "note": "Misaq-ul-Mall (the branch is near it)",
+    "addr": "Hajiabad Near Misaq ul Mall, Faisalabad-3",
+    "code": "AMHSRF",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMHSRF-1.jpg",
+     "assets/branches/AMHSRF-2.jpg"
+    ],
+    "pa": [
+     1.184,
+     0.789
+    ]
+   },
+   {
+    "id": "fsd-4",
+    "name": "Faisalabad 4 (Jhang Road)",
+    "lat": 31.4005,
+    "lng": 73.042,
+    "x": 1.48266,
+    "y": 1.0803,
+    "e": 0.027,
+    "exact": false,
+    "note": "Jhang Road near Gulfishan Chowk (approximate)",
+    "addr": "Main Jhang Road near Gulfishan Chowk, Faisalabad",
+    "code": "AMJRF",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMJRF-1.jpg",
+     "assets/branches/AMJRF-2.jpg"
+    ],
+    "pa": [
+     1.618,
+     0.966
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gojra",
+  "city": "Gojra",
+  "lat": 31.1493,
+  "lng": 72.6832,
+  "hq": false,
+  "x": 1.29548,
+  "y": 0.92958,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Pensra Road Gojra near the Arqam School",
+  "list": [
+   "Gojra"
+  ],
+  "br": [
+   {
+    "id": "gojra",
+    "name": "Gojra",
+    "lat": 31.1493,
+    "lng": 72.6832,
+    "x": 1.29548,
+    "y": 0.92958,
+    "e": 0.024,
+    "exact": false,
+    "note": "the centre of Gojra (the branch is on Pensra Road)",
+    "addr": "Pensra Road Gojra near the Arqam School",
+    "code": "AMPRG",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMPRG-1.jpg",
+     "assets/branches/AMPRG-2.jpg"
+    ],
+    "pa": [
+     1.63,
+     1.053
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chishtian",
+  "city": "Chishtian",
+  "lat": 29.7971,
+  "lng": 72.8577,
+  "hq": false,
+  "x": 1.38651,
+  "y": 0.11826,
+  "e": 0.02,
+  "n": 1,
+  "addr": "Khawaja Qutab Alam Road Chistian",
+  "list": [
+   "Chishtian"
+  ],
+  "br": [
+   {
+    "id": "chishtian",
+    "name": "Chishtian",
+    "lat": 29.7971,
+    "lng": 72.8577,
+    "x": 1.38651,
+    "y": 0.11826,
+    "e": 0.02,
+    "exact": false,
+    "note": "the centre of Chishtian (the branch is on Khawaja Qutab Alam Road)",
+    "addr": "Khawaja Qutab Alam Road Chistian",
+    "code": "AMKRC",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMKRC-1.jpg",
+     "assets/branches/AMKRC-2.jpg"
+    ],
+    "pa": [
+     1.423,
+     0.939
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bahawalnagar",
+  "city": "Bahawalnagar",
+  "lat": 29.9983,
+  "lng": 73.2527,
+  "hq": false,
+  "x": 1.59258,
+  "y": 0.23898,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Main City Chowk Urdu Road Bahawalnagar Near Al Saeed",
+  "list": [
+   "Bahawalnagar"
+  ],
+  "br": [
+   {
+    "id": "bahawalnagar",
+    "name": "Bahawalnagar",
+    "lat": 29.9983,
+    "lng": 73.2527,
+    "x": 1.59258,
+    "y": 0.23898,
+    "e": 0.024,
+    "exact": false,
+    "note": "the centre of Bahawalnagar (the branch is on City Chowk, Urdu Road)",
+    "addr": "Main City Chowk Urdu Road Bahawalnagar Near Al Saeed",
+    "code": "AMURB",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMURB-1.jpg"
+    ],
+    "pa": [
+     1.002
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haroonabad",
+  "city": "Haroonabad",
+  "lat": 29.6121,
+  "lng": 73.138,
+  "hq": false,
+  "x": 1.53275,
+  "y": 0.00726,
+  "e": 0.024,
+  "n": 1,
+  "addr": "Haroonabad (the full address will be added)",
+  "list": [
+   "Haroonabad"
+  ],
+  "br": [
+   {
+    "id": "haroonabad",
+    "name": "Haroonabad",
+    "lat": 29.6121,
+    "lng": 73.138,
+    "x": 1.53275,
+    "y": 0.00726,
+    "e": 0.024,
+    "exact": false,
+    "note": "the centre of Haroonabad",
+    "addr": "Haroonabad (the full address will be added)",
+    "code": "AMHRN",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMHRN-1.jpg",
+     "assets/branches/AMHRN-2.jpg"
+    ],
+    "pa": [
+     1.284,
+     0.717
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mailsi",
+  "city": "Mailsi",
+  "lat": 29.8012,
+  "lng": 72.174,
+  "hq": false,
+  "x": 1.02983,
+  "y": 0.12072,
+  "e": 0.02,
+  "n": 1,
+  "addr": "Near NADRA Office Main Vehari Road Mailsi",
+  "list": [
+   "Mailsi"
+  ],
+  "br": [
+   {
+    "id": "mailsi",
+    "name": "Mailsi",
+    "lat": 29.8012,
+    "lng": 72.174,
+    "x": 1.02983,
+    "y": 0.12072,
+    "e": 0.02,
+    "exact": false,
+    "note": "the centre of Mailsi (the branch is on Main Vehari Road)",
+    "addr": "Near NADRA Office Main Vehari Road Mailsi",
+    "code": "AMVRM",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMVRM-1.jpg"
+    ],
+    "pa": [
+     1.483
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jahanian",
+  "city": "Jahanian",
+  "lat": 30.0436,
+  "lng": 71.8172,
+  "hq": false,
+  "x": 0.84369,
+  "y": 0.26616,
+  "e": 0.016,
+  "n": 1,
+  "addr": "By Pass Chowk near Alflah bank jahania",
+  "list": [
+   "Jahanian"
+  ],
+  "br": [
+   {
+    "id": "jahanian",
+    "name": "Jahanian",
+    "lat": 30.0436,
+    "lng": 71.8172,
+    "x": 0.84369,
+    "y": 0.26616,
+    "e": 0.016,
+    "exact": false,
+    "note": "the centre of Jahanian (the branch is on By Pass Chowk)",
+    "addr": "By Pass Chowk near Alflah bank jahania",
+    "code": "AMBCJ",
+    "brand": "Al-Mumtaz Electronics",
+    "pics": [
+     "assets/branches/AMBCJ-1.jpg",
+     "assets/branches/AMBCJ-2.jpg"
+    ],
+    "pa": [
+     1.497,
+     0.781
+    ]
+   }
+  ]
+ }
+]
